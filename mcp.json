@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "mcp",
+  "slug": "memory-knowledge-graph",
+  "displayName": "Memory Knowledge Graph MCP",
+  "version": "1.0.0",
+  "category": "memory",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Persistent entity-relation knowledge graph MCP server for cross-session architectural memory.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@modelcontextprotocol/server-memory"
+  ],
+  "requiredEnv": [],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/memory-knowledge-graph#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/memory-knowledge-graph/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/memory-knowledge-graph.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/memory-knowledge-graph"
+  }
+}
