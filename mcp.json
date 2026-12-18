@@ -16,6 +16,14 @@
     "@modelcontextprotocol/server-memory"
   ],
   "requiredEnv": [],
+  "discovery": {
+    "aliases": ["knowledge graph", "memory graph"],
+    "provides": ["knowledge-graph"],
+    "triggers": {
+      "verbs": ["remember", "store", "link"],
+      "nouns": ["knowledge graph", "memory graph", "entity", "entities"]
+    }
+  },
   "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
   "license": "Apache-2.0",
   "homepage": "https://github.com/OstroCowork/memory-knowledge-graph#readme",
